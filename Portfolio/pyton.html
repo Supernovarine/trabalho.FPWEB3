@@ -1,0 +1,81 @@
+ <!doctype html>
+    <html lang="pt-BR">
+    <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>Portfólio • Daniela Silveira Varine</title>
+      <meta name="description" content="Portfólio pessoal (CV online) de Daniela Silveira Varine.">
+      <!--
+        Requisitos mínimos:
+        - HTML5 sem frameworks (Bootstrap/Wix/WordPress) -> apenas HTML e CSS.
+        - Menu visível em todas as páginas, com pelo menos 4 links (temos 5).
+        - Layout responsivo simples, usando Flex/Grid básicos de CSS puro.
+      -->
+      <link rel="stylesheet" href="trabalho.css">
+    </head>
+
+      <!-- Cabeçalho fixo com navegação principal presente em TODAS as páginas -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="Voltar para a página inicial">
+         
+            <!-- Avatar com iniciais (CSS) para não depender de imagem externa -->
+          <span class="avatar" aria-hidden="true">DSV</span>
+          <span class="brand-text">Daniela Silveira Varine</span>
+        </a>
+        <nav aria-label="Navegação principal">
+          <ul class="nav-list">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="sobre.html">Sobre mim</a></li>
+            <li><a href="formacao.html">Formação</a></li>
+            <li><a href="portfolio.html">Portfólio</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    
+    <body>
+    <main class="container page">
+      <header class="page-header">
+        <h1>Script em Python</h1>
+      </header>
+
+
+      <!-- Grade simples de cards de projetos -->
+      <section class="portfolio-grid">
+        <article class="project">
+         
+            <h2>Exercícios</h2>
+            <img src = "IMG_Codigo/img1.png">
+          <a class="btn btn-sm" href="trabalhoLPA4.py" aria-label="Abrir projeto landing page">Baixar Código</a>
+        </article>
+
+
+        <article class="project">
+         
+            <h2>Exercícios</h2>
+            <img src = "IMG_Codigo/img2.png">
+          <a class="btn btn-sm" href="trabalhoLPA3.py" aria-label="Abrir projeto landing page">Baixar Código</a>
+        </article>      </section>
+
+
+      <p class="muted tip">
+      </p>
+    </main>
+  </body>
+</html>
+  
+
+<html>
+    <!-- Rodapé simples com direitos autorais -->
+  <footer class="site-footer">
+      <div class="container footer-inner">
+        <small>© <span id="year"></span>  Daniela Silveira Varine • Portfólio pessoal • Todos os direitos reservados </small>
+      </div>
+      <script>
+        // JavaScript opcional e livre: apenas para atualizar o ano automaticamente.
+        document.getElementById('year').textContent = new Date().getFullYear();
+      </script>
+    </footer>
+</html>

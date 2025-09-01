@@ -1,0 +1,87 @@
+  <!-- 2º Pagina - Sobra Mim -->
+    <!doctype html>
+    <html lang="pt-BR">
+    <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>Portfólio • Daniela Silveira Varine</title>
+      <meta name="description" content="Portfólio pessoal (CV online) de Daniela Silveira Varine.">
+      <!--
+        Requisitos mínimos:
+        - HTML5 sem frameworks (Bootstrap/Wix/WordPress) -> apenas HTML e CSS.
+        - Menu visível em todas as páginas, com pelo menos 4 links (temos 5).
+        - Layout responsivo simples, usando Flex/Grid básicos de CSS puro.
+      -->
+      <link rel="stylesheet" href="css/trabalho.css">
+    </head>
+
+    <!-- Cabeçalho fixo com navegação principal presente em TODAS as páginas -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="Voltar para a página inicial">
+         
+            <!-- Avatar com iniciais (CSS) para não depender de imagem externa -->
+          <span class="avatar" aria-hidden="true">DSV</span>
+          <span class="brand-text">Daniela Silveira Varine</span>
+        </a>
+        <nav aria-label="Navegação principal">
+          <ul class="nav-list">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="sobre.html">Sobre mim</a></li>
+            <li><a href="formacao.html">Formação</a></li>
+            <li><a href="portfolio.html">Portfólio</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <body>
+    <main class="container page">
+      <header class="page-header">
+        <h1>Sobre mim</h1>
+        <p class="muted">Um pouco da minha história, interesses e objetivos.</p>
+      </header>
+
+
+      <section class="grid-2">
+        <div>
+          <h2>Quem sou</h2>
+          <p>
+            Sou a Daniela Silveira Varine. Moro com minha família (somos 2 adultos e um bebê) e organizo minha rotina pela manhã.
+            Estou cursando Análise e Desenvolvimento de Sistemas, com interesse em desenvolvimento web e, no médio prazo, em cibersegurança.
+          </p>
+          <p>
+            Meu plano inicial na adolecencia sempre foi ser arquiteta, mas em meia a vida, me vi tendo que achar alternativas para me sustentar em uma cidade que nunca me ofereceu boas alternaticas de empregos. Não queria ser mais vitima do destino, e decidi que era hora de mudar.
+            Foi quando comecei a estudar programação, e me apaixonei pela área. Hoje, estou focada em aprender o máximo que puder, e me tornar uma profissional qualificada. Além de ter mas tempo para me dedicar ao meus irmãos que são minha maior prioridade e de ter tempo para mim mesma.
+          </p>
+        </div>
+        <div>
+          <h2>Hobbies & interesses</h2>
+          <ul class="checklist">
+            <li>Cozinhar coisas gostasas</li>
+            <li>Leitora Voraz</li>
+            <li>Projetos de artessanatos</li>
+            <li>Assistir séries e filmes</li>
+            <li>Ouvir música e podcasts</li>
+            <li>Viajar e conhecer lugares novos</li>
+            <li>Estar com minha família e amigos</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
+
+<html>
+    <!-- Rodapé simples com direitos autorais -->
+  <footer class="site-footer">
+      <div class="container footer-inner">
+        <small>© <span id="year"></span>  Daniela Silveira Varine • Portfólio pessoal • Todos os direitos reservados </small>
+      </div>
+      <script>
+        // JavaScript opcional e livre: apenas para atualizar o ano automaticamente.
+        document.getElementById('year').textContent = new Date().getFullYear();
+      </script>
+    </footer>
+</html>

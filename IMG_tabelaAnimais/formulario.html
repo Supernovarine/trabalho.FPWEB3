@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Pedido Pizza</h1>
+    <form method="get" action="teste.php">
+        Nome: <input type="text" name="nome"> <br>
+        <br>
+        Telefone: <input type="text" name="telefone"> <br>
+        <br>
+        Email: <input type="email" name="email"> <br>
+        <br>
+        Endereço: <input type="text" name="endereco"> <br>
+        <br>
+        Data da Entrega: 
+    <input type="date" name="dataEntrega"> <br>
+    <br>
+    Tamanho: 
+        <input type="radio" name="tamanho" value="p" checked> Pequena
+        <input type="radio" name="tamanho" value="m"> Média
+        <input type="radio" name="tamanho" value="g"> Grande 
+        <br>
+        <br>
+        Sabor:
+        <select name="sabor">
+            <option>Mussarela</option>
+            <option>Calabresa</option>
+            <option>Portuguesa</option>
+            <option>Frango com Catupiry</option>
+            <option>Vegetariana</option>
+            <option>Quatro Queijos</option>
+        </select>
+        <br>
+        <Br>
+        Adicionais
+        <input type="checkbox" name="adicionais[]" value="borda"> Borda Recheada
+        <input type="checkbox" name="adicionais[]" value="bacon"> Bacon
+        <input type="checkbox" name="adicionais[]" value="cebola"> Cebola
+        <input type="checkbox" name="adicionais[]" value="palmito"> Palmito
+        <br>
+        <br>
+        Observações:<br> 
+        <textarea name="observacoes"></textarea> <br>
+        <input type="submit" value="Enviar">
+    <br>
+    <br>
+    
+    </form>
+</body>
+</html>

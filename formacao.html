@@ -1,0 +1,90 @@
+  <!-- 4º Pagina - Formação -->
+    <!doctype html>
+    <html lang="pt-BR">
+    <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>Portfólio • Daniela Silveira Varine</title>
+      <meta name="description" content="Portfólio pessoal (CV online) de Daniela Silveira Varine.">
+      <!--
+        Requisitos mínimos:
+        - HTML5 sem frameworks (Bootstrap/Wix/WordPress) -> apenas HTML e CSS.
+        - Menu visível em todas as páginas, com pelo menos 4 links (temos 5).
+        - Layout responsivo simples, usando Flex/Grid básicos de CSS puro.
+      -->
+      <link rel="stylesheet" href="css/trabalho.css">
+    </head>
+
+    <!-- Cabeçalho fixo com navegação principal presente em TODAS as páginas -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="Voltar para a página inicial">
+         
+            <!-- Avatar com iniciais (CSS) para não depender de imagem externa -->
+          <span class="avatar" aria-hidden="true">DSV</span>
+          <span class="brand-text">Daniela Silveira Varine</span>
+        </a>
+        <nav aria-label="Navegação principal">
+          <ul class="nav-list">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="sobre.html">Sobre mim</a></li>
+            <li><a href="formacao.html">Formação</a></li>
+            <li><a href="portfolio.html">Portfólio</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+ <body>
+   
+    <main class="container page">
+      <header class="page-header">
+        <h1>Formação</h1>
+        <p class="muted">Educação, cursos e idiomas.</p>
+      </header>
+
+
+      <section class="timeline">
+        <article class="t-item">
+          <h2>Graduação – Análise e Desenvolvimento de Sistemas</h2>
+          <p class="t-meta">2024–atual</p>
+          <p>2º semestre. Ênfase atual em HTML, CSS, JavaScript e fundamentos de dados.</p>
+        </article>
+
+
+        <article class="t-item">
+          <h2>Formações complementares</h2>
+          <ul>
+            <li>Introdução à programação com Python (algoritmos, tipos, sintaxe, resolução de problemas)</li>
+            <li>Desenvolvimento Web (HTML, CSS e JS)</li>
+            <li>Noções de segurança da informação</li>
+          </ul>
+        </article>
+
+
+        <article class="t-item">
+          <h2>Idiomas</h2>
+          <ul>
+            <li>Português — nativo</li>
+            <li>Inglês — básico/intermediário</li>
+          </ul>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
+
+
+
+<html>
+    <!-- Rodapé simples com direitos autorais -->
+  <footer class="site-footer">
+      <div class="container footer-inner">
+        <small>© <span id="year"></span>  Daniela Silveira Varine • Portfólio pessoal • Todos os direitos reservados </small>
+      </div>
+      <script>
+        // JavaScript opcional e livre: apenas para atualizar o ano automaticamente.
+        document.getElementById('year').textContent = new Date().getFullYear();
+      </script>
+    </footer>
+</html>

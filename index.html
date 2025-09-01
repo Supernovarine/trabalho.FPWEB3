@@ -1,0 +1,88 @@
+  <!-- 1º Pagina - Início -->
+    <!doctype html>
+    <html lang="pt-BR">
+    <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>Portfólio • Daniela Silveira Varine</title>
+      <meta name="description" content="Portfólio pessoal (CV online) de Daniela Silveira Varine.">
+      <!--
+        Requisitos mínimos:
+        - HTML5 sem frameworks (Bootstrap/Wix/WordPress) -> apenas HTML e CSS.
+        - Menu visível em todas as páginas, com pelo menos 4 links (temos 5).
+        - Layout responsivo simples, usando Flex/Grid básicos de CSS puro.
+      -->
+        
+      <link rel="stylesheet" href="css/trabalho.css">
+    </head>
+
+    <!-- Cabeçalho fixo com navegação principal presente em TODAS as páginas -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="Voltar para a página inicial">
+         
+            <!-- Avatar com iniciais (CSS) para não depender de imagem externa -->
+          <span class="avatar" aria-hidden="true">DSV</span>
+          <span class="brand-text">Daniela Silveira Varine</span>
+        </a>
+        <nav aria-label="Navegação principal">
+          <ul class="nav-list">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="sobre.html">Sobre mim</a></li>
+            <li><a href="formacao.html">Formação</a></li>
+            <li><a href="portfolio.html">Portfólio</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+  <body>
+    <main class="container hero">
+      <!-- Seção de destaque (hero) -->
+      <section>
+        <h1>Olá! Meu nome é Daniela</h1>
+        <p class="lead">
+          Estudante de Análise e Desenvolvimento de Sistemas (2º semestre) e apaixonada por tecnologia.
+          Tenho conhecimentos práticos em redes e protocolos, segurança da informação. Além disso, estou me especializando em desenvolvimento web (HTML, CSS, JavaScript) e análise de dados (Python, SQL).
+          Mas para além do aprendizado técnico, valorizo a criatividade, a colaboração e a busca constante por soluções inovadoras.
+        </p>
+        <div class="cta">
+          <a class="btn" href="sobre.html">Me conheça para além da Formação</a>
+        </div>
+      </section>
+
+      <!-- Cards de atalho -->
+      <section class="cards">
+        <article class="card">
+          <h2>Formação</h2>
+          <p>Faculdade e estudos complementares.</p>
+          <a class="card-link" href="formacao.html" aria-label="Ir para Formação">Ver detalhes →</a>
+        </article>
+        <article class="card">
+          <h2>Portfólio</h2>
+          <p>Projetos práticos de programação, páginas web e pequenos scripts em Python desenvolvidos ao longo da graduação.</p>
+          <a class="card-link" href="portfolio.html" aria-label="Ir para Portfólio">Explorar projetos →</a>
+        </article>
+        <article class="card">
+          <h2>Contato</h2>
+          <p>Fale comigo para oportunidades, parcerias e freelas.</p>
+          <a class="card-link" href="contato.html" aria-label="Ir para Contato">Enviar mensagem →</a>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
+
+<html>
+    <!-- Rodapé simples com direitos autorais -->
+  <footer class="site-footer">
+      <div class="container footer-inner">
+        <small>© <span id="year"></span>  Daniela Silveira Varine • Portfólio pessoal • Todos os direitos reservados </small>
+      </div>
+      <script>
+        // JavaScript opcional e livre: apenas para atualizar o ano automaticamente.
+        document.getElementById('year').textContent = new Date().getFullYear();
+      </script>
+    </footer>
+</html>
